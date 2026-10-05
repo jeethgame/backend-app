@@ -1,3 +1,8 @@
+require('dotenv').config();  // Load env variables
+
+const secret = process.env.MY_SECRET_KEY;
+console.log("My Secret Key is:", secret);
+
 var express = require('express');
 var router = express.Router();
 
